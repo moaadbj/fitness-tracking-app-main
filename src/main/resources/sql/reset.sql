@@ -1,0 +1,13 @@
+DROP TABLE IF EXISTS ExerciseMuscle;
+
+DROP TABLE IF EXISTS ProgramExercise;
+
+DROP TABLE IF EXISTS ProfileProgram;
+
+DROP TABLE IF EXISTS Exercise;
+
+DROP TABLE IF EXISTS Muscle;
+
+DROP TABLE IF EXISTS Program;
+
+DROP TABLE IF EXISTS Profile;

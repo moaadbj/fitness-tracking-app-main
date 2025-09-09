@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="800.0" prefWidth="1280.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ulb.views.WorkoutSession.WorkoutSessionViewController">
+   <children>
+      <Button fx:id="nextButton" layoutX="744.0" layoutY="620.0" mnemonicParsing="false" onAction="#nextButtonClicked" text="Next">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Button>
+      <Button fx:id="mainButton" layoutX="590.0" layoutY="620.0" mnemonicParsing="false" onAction="#onMainButtonClicked" text="Start">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Button>
+      <Button fx:id="previousButton" layoutX="391.0" layoutY="620.0" mnemonicParsing="false" onAction="#previousButtonClicked" text="Previous">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Button>
+      <Label fx:id="titleLabel" layoutX="443.0" layoutY="41.0">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Label>
+      <TextArea fx:id="descriptionText" editable="false" layoutX="219.0" layoutY="120.0" prefHeight="200.0" prefWidth="614.0" wrapText="true">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </TextArea>
+      <Text layoutX="58.0" layoutY="229.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Description">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Text>
+      <Text fx:id="timer" layoutX="334.0" layoutY="519.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Timer" textAlignment="CENTER" wrappingWidth="614.0">
+         <font>
+            <Font size="72.0" />
+         </font>
+      </Text>
+      <Button fx:id="resetTimer" layoutX="783.0" layoutY="482.0" mnemonicParsing="false" onAction="#onResetButtonClicked" prefHeight="18.0" prefWidth="101.0" text=" Reset Timer" />
+      <ImageView fx:id="image" fitHeight="239.0" fitWidth="333.0" layoutX="890.0" layoutY="84.0" pickOnBounds="true" preserveRatio="true" />
+      <Button fx:id="muteButton" layoutX="1134.0" layoutY="22.0" mnemonicParsing="false" onAction="#onMuteButtonClicked" prefHeight="38.0" prefWidth="89.0" text="Mute" />
+   </children>
+</AnchorPane>
